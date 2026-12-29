@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Grouped Transfer Bound for Covering Sequences ($B_D \le 4$)
 
 This repository proves a factor-of-2 improvement over Theorem 3 and Corollary 5 of Pham, Ta, and Vu, *Covering Sequences for Insertions or Deletions* (`arXiv:2612.22538`, Dec 2026), and over the open bound `1 <= B_D <= 8` tracked in `google-deepmind/formal-conjectures#12811`.
