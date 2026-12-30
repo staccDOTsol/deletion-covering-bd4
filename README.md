@@ -1,3 +1,5 @@
+> Support independent math & formalization work (one-time or monthly): https://github.com/sponsors/staccDOTsol
+
 # Grouped transfer for covering sequences
 
 **The Lean result is a window theorem.** For $q \ge 2$ and $1 \le r \le n$, `GroupedTransfer.grouped_transfer_windows` locates every requested rotation within the first $G((q^r+1)n-1)$ symbols of a concatenation of $G$ grouped blocks. The [proof note](PROOF_BD_LE_4.md) uses this result to derive $1 \le B_D \le 4$ for binary single deletion.
