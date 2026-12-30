@@ -1,0 +1,419 @@
+{
+  "proofs": {
+    "GroupedTransfer.lean": {
+      "GroupedTransfer.digitQ_eq_of_eq_mod": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.digitQ_eq_of_eq_mod._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.digitQ_eq_of_eq_mod._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.digitQ_high": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.digitQ_high._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.digitQ_low": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.digitQ_low._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.digitQ_low._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.digitQ_lt": [],
+      "GroupedTransfer.grouped_transfer_windows": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.grouped_transfer_windows._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.grouped_transfer_windows._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.grouped_transfer_windows._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.grouped_transfer_windows._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.grouped_transfer_windows._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_11": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_12": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_13": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_16": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_18": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_19": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_20": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_21": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_22": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_23": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_24": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_25": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_26": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_27": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_28": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_29": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_30": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_31": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_32": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_33": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_34": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_35": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_36": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_37": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_38": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_39": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_40": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_41": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_8": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.rot_word_in_groupedBlock._proof_1_9": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_digits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_digits._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_digits._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_digits._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_digits._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_surj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_surj._proof_1_1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_surj._proof_1_2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_surj._proof_1_3": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_surj._proof_1_4": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_surj._proof_1_5": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_surj._proof_1_6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "GroupedTransfer.shifted_perm_surj._proof_1_7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "ci/Statements.lean": {
+      "StatementChecks.concatBlocks_rule": [],
+      "StatementChecks.digitQ_eq_of_eq_mod_type": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "StatementChecks.digitQ_high_type": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "StatementChecks.digitQ_low_type": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "StatementChecks.digitQ_lt_type": [],
+      "StatementChecks.digitQ_rule": [],
+      "StatementChecks.groupedBlock_rule": [],
+      "StatementChecks.grouped_transfer_windows_type": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "StatementChecks.rot_word_in_groupedBlock_type": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "StatementChecks.shifted_perm_digits_type": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "StatementChecks.shifted_perm_surj_type": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "StatementChecks.wordPT_rule": []
+    }
+  },
+  "smoke": [
+    {
+      "source": "verify_theorem.py",
+      "args": [],
+      "stderr": "",
+      "stdout_lines": 65,
+      "stdout_sha256": "a094c5b4b53849ac469b06c474281259c874f0fd4d932040b46d64e6897b5aec",
+      "counts": {
+        "pairs": 24,
+        "identities": 97730,
+        "internal_shifts": 84,
+        "images": 649592,
+        "shapes": 18,
+        "blocks": 46184,
+        "rotations": 25453082,
+        "covers": 8,
+        "groups": 66,
+        "grouped_rotations": 4528,
+        "cyclic_windows": 5024,
+        "deletions": 46402,
+        "targets": 1664,
+        "comparisons": 7
+      }
+    }
+  ]
+}

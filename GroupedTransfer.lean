@@ -1,9 +1,7 @@
 /-
-  Grouped Transfer Bound for Cyclic Single-Deletion Covering Sequences
-  Halves Theorem 3 and Corollary 5 of Pham, Ta, Vu (arXiv:2612.22538):
-    1 <= B_D <= 4  (improving 1 <= B_D <= 8)
-
-  Standalone Lean 4.37.1 proof: zero Mathlib, zero sorry, zero native_decide.
+  Shifted surjectivity and non-cyclic windows in grouped blocks.
+  The covering-code reduction and the limit argument for B_D ≤ 4
+  are paper arguments in PROOF_BD_LE_4.md.
 -/
 
 namespace GroupedTransfer
@@ -15,7 +13,7 @@ def digitQ (q r d x : Nat) : Nat :=
 theorem digitQ_lt {q r d x : Nat} (hq : 0 < q) : digitQ q r d x < q :=
   Nat.mod_lt _ hq
 
-/-- Reconstruct an r-digit base-q number from its digits: two numbers < q^r with equal digits agree. -/
+/-- Equal residues modulo q^r have equal digits at every position d < r. -/
 theorem digitQ_eq_of_eq_mod {q r d x y : Nat}
     (h : x % q ^ r = y % q ^ r) (hd : d < r) :
     digitQ q r d x = digitQ q r d y := by
@@ -114,7 +112,7 @@ theorem digitQ_high {q r s d y : Nat} (hd : d < s) (hs : s < r) :
   rw [he]
 
 /-- Digit extraction from the low part of a number:
-    for d < r - s < r, the d-th digit of (y % q^(r-s)) (as an (r-s)-digit number) equals digitQ q r (s + d) y. -/
+    for s < r and d < r - s, the d-th digit of (y % q^(r-s)) (as an (r-s)-digit number) equals digitQ q r (s + d) y. -/
 theorem digitQ_low {q r s d y : Nat} (_hq : 0 < q) (hd : d < r - s) (hs : s < r) :
     digitQ q (r - s) d (y % q ^ (r - s)) = digitQ q r (s + d) y := by
   unfold digitQ
@@ -173,7 +171,7 @@ theorem shifted_perm_digits (q r s : Nat) (hq : 2 ≤ q) (hs1 : 1 ≤ s) (hs2 : 
     have h2 := digitQ_high (q := q) (r := r) (s := s) (d := d) (y := tau) hd hs2
     rw [← h1, ← h2, hhigh]
 
-/-- The grouped block B_r(p) of length (q^r + 1) * n - 1, where p has length n - r.
+/-- For 1 ≤ r ≤ n, the first (q^r + 1) * n - 1 values encode the grouped block B_r(p).
     Layout: (p ++ tau_0)(p ++ tau_1)...(p ++ tau_{q^r - 1}) ++ p ++ 0^{r-1}. -/
 def groupedBlock (q r n : Nat) (p : Nat → Nat) (idx : Nat) : Nat :=
   let M := q ^ r
@@ -185,7 +183,7 @@ def groupedBlock (q r n : Nat) (p : Nat → Nat) (idx : Nat) : Nat :=
     let off := idx - M * n
     if off < n - r then p off else 0
 
-/-- A rotation of the length-n word (p ++ tau_digits). -/
+/-- The first n values encode the unrotated word (p ++ tau_digits) for r ≤ n. -/
 def wordPT (q r n : Nat) (p : Nat → Nat) (tau : Nat) (idx : Nat) : Nat :=
   if idx < n - r then p idx else digitQ q r (idx - (n - r)) tau
 
@@ -340,15 +338,14 @@ theorem rot_word_in_groupedBlock (q r n : Nat) (hq : 2 ≤ q) (_hr : 1 ≤ r) (h
             have hdeq : t + u - n - (n - r) = d := rfl
             rw [hdeq, hhd]
 
-/-- Concatenate a sequence of blocks, each of length L, into a single function of length numBlocks * L. -/
+/-- For positive L, read successive length-L prefixes of the indexed blocks. -/
 def concatBlocks (L : Nat) (blk : Nat → Nat → Nat) (idx : Nat) : Nat :=
   blk (idx / L) (idx % L)
 
-/-- Main Grouped Transfer Theorem (for all q >= 2, r >= 1, n >= r):
-    If `blk` assigns to each pair index `g < G` a word `p g : Nat → Nat` of length `n - r`,
-    then the concatenation of `groupedBlock q r n (p g)` over `g < G` has total length
-    `G * ((q^r + 1) * n - 1)` and contains EVERY rotation of `wordPT q r n (p g) tau`
-    for ALL `g < G`, ALL `tau < q^r`, and ALL `t < n` as a contiguous (non-cyclic) window of length `n`. -/
+/-- For q ≥ 2 and 1 ≤ r ≤ n, each (g, tau, t) in the indicated ranges has a
+    length-n window within the first G * L values of the concatenation.
+    Only the first n - r values of each p g matter. These values are arbitrary
+    naturals. Different triples may give identical words. -/
 theorem grouped_transfer_windows (q r n G : Nat) (hq : 2 ≤ q) (hr : 1 ≤ r) (hrn : r ≤ n)
     (p : Nat → Nat → Nat) (g : Nat) (hg : g < G) (tau : Nat) (htau : tau < q ^ r)
     (t : Nat) (ht : t < n) :
